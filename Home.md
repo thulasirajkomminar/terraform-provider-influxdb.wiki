@@ -1,4 +1,6 @@
-# Configure provider
+# Using the provider
+
+## Configure provider
 
 ```hcl
 terraform {
@@ -18,9 +20,9 @@ provider "influxdb" {
 }
 ```
 
-# Manage resources
+## Resources
 
-## Organization:
+### Organization:
 
 ```hcl
 resource "influxdb_organization" "iot" {
@@ -29,7 +31,7 @@ resource "influxdb_organization" "iot" {
 }
 ```
 
-## Bucket:
+### Bucket:
 
 ```hcl
 resource "influxdb_bucket" "signals" {
@@ -40,7 +42,7 @@ resource "influxdb_bucket" "signals" {
 }
 ```
 
-## Authorization:
+### Authorization:
 
 ```hcl
 resource "influxdb_authorization" "signals_rw" {
@@ -66,7 +68,7 @@ resource "influxdb_authorization" "signals_rw" {
 }
 ```
 
-# Data Sources
+## Data Sources
 
 ```hcl
 data "influxdb_organization" "iot" {
